@@ -1,0 +1,31 @@
+[package]
+name = "noteweave"
+version = "0.5.0"
+description = "A native macOS editor for Markdown, SQL, JSON, CSV and everyday text files"
+authors = ["NoteWeave contributors"]
+license = "Apache-2.0"
+repository = "https://github.com/jeon6192/NoteWeave"
+edition = "2021"
+publish = false
+rust-version = "1.90"
+
+[features]
+default = ["custom-protocol"]
+custom-protocol = ["tauri/custom-protocol"]
+
+[build-dependencies]
+tauri-build = { version = "=2.7.3", features = [] }
+cc = "=1.8.0"
+
+[dependencies]
+tauri = { version = "=2.12.4", features = [] }
+serde = { version = "=1.0.228", features = ["derive"] }
+serde_json = "1"
+sha2 = "=0.10.9"
+tauri-plugin-dialog = "=2.8.3"
+encoding_rs = "=0.8.35"
+
+[profile.release]
+codegen-units = 1
+lto = "thin"
+strip = true

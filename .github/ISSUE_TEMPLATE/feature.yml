@@ -1,0 +1,14 @@
+name: 기능 제안 / Feature request
+description: 있으면 좋을 기능을 제안해 주세요.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes: { label: 어떤 일을 할 때 불편한가요?, description: 원하는 기능보다 하려던 일을 먼저 적어 주세요. }
+    validations: { required: true }
+  - type: textarea
+    id: idea
+    attributes: { label: 어떻게 되면 좋을까요? }
+  - type: textarea
+    id: now
+    attributes: { label: 지금은 어떻게 하고 있나요?, description: 다른 앱을 쓰고 있다면 그 방법도 적어 주세요. }

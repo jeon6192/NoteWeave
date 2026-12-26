@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.png binary
+*.icns binary
+THIRD_PARTY_NOTICES.txt linguist-generated -whitespace
+src/theme-catalog.ts linguist-generated
+public/theme-notices/** -whitespace linguist-documentation
+scripts/license-texts/** -whitespace linguist-documentation

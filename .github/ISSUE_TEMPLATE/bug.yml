@@ -1,0 +1,26 @@
+name: 버그 제보 / Bug report
+description: 기대와 다르게 움직이는 점을 알려 주세요.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: 회사 문서나 비밀번호, 토큰은 넣지 말고 만든 예시로 바꿔 주세요. 한국어와 영어 모두 괜찮습니다.
+  - type: textarea
+    id: what
+    attributes: { label: 어떤 문제가 있나요?, description: 실제로 일어난 일과 기대한 결과를 적어 주세요. }
+    validations: { required: true }
+  - type: textarea
+    id: steps
+    attributes: { label: 다시 일으키는 순서, placeholder: "1. CSV 파일을 연다\n2. 표를 누른다\n3. …" }
+    validations: { required: true }
+  - type: input
+    id: version
+    attributes: { label: NoteWeave 버전, description: 메뉴 막대의 NoteWeave › NoteWeave에 관하여에서 볼 수 있습니다., placeholder: 0.5.0 }
+    validations: { required: true }
+  - type: input
+    id: macos
+    attributes: { label: macOS 버전과 Mac 종류, placeholder: macOS 15.7 / Apple Silicon }
+    validations: { required: true }
+  - type: textarea
+    id: extra
+    attributes: { label: 화면 이미지나 예시 파일 }

@@ -1,0 +1,16 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "noteweave-workspaces",
+  "description": "기본 편집 창의 이벤트 수신과 제목줄 끌기·두 번 눌러 확대, 전체 화면 확인만 허용해. 파일·종료는 호출 창을 검사한 host 명령으로 처리해.",
+  "windows": [
+    "main",
+    "document-*"
+  ],
+  "permissions": [
+    "core:event:allow-listen",
+    "core:event:allow-unlisten",
+    "core:window:allow-start-dragging",
+    "core:window:allow-internal-toggle-maximize",
+    "core:window:allow-is-fullscreen"
+  ]
+}

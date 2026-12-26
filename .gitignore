@@ -1,0 +1,24 @@
+# 빌드 결과와 의존성
+node_modules/
+dist/
+src-tauri/target/
+src-tauri/gen/
+.cache/
+__pycache__/
+
+# 비밀 값
+.env
+.env.*
+!.env.example
+
+# 운영체제와 편집기
+.DS_Store
+.idea/
+.vscode/
+
+# 개인 작업 자료
+/local-evidence/
+/internal/
+docs/TEMP_*
+.omc/
+CLAUDE.local.md

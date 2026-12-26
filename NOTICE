@@ -1,0 +1,11 @@
+NoteWeave
+Copyright 2026 NoteWeave contributors
+
+Licensed under the Apache License, Version 2.0. See LICENSE.
+
+This product includes software developed by the Colorsublime.com.
+(The Monokai color theme. See public/theme-notices/monokai.txt in the source, or
+theme-notices/monokai.txt in the app's Resources folder.)
+
+Licenses of bundled components: THIRD_PARTY_NOTICES.txt
+Licenses of bundled color themes: public/theme-notices/ (theme-notices/ in the app)
